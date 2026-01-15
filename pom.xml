@@ -40,9 +40,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>ru.max</groupId>
-            <artifactId>max-bot-api</artifactId>
-            <version>0.0.6-SNAPSHOT</version>
+            <groupId>com.github.gulammaxim</groupId>
+            <artifactId>max-bot-api-client-java</artifactId>
+            <version>-7f767938cc-1</version>
         </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
@@ -231,6 +231,10 @@
     </distributionManagement>
 
     <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
         <repository>
             <id>ossrh</id>
             <name>Sonatype OSSRH</name>
